@@ -1,0 +1,6 @@
+@DemoWebAPI4std_HostAddress = http://localhost:5001
+
+GET {{DemoWebAPI4std_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
